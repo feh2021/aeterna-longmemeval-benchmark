@@ -1,0 +1,2 @@
+# Preserve exact byte-for-byte SHA-256 integrity across Windows/macOS/Linux clones
+* -text

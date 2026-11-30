@@ -1,0 +1,52 @@
+{
+  "benchmark": "LongMemEval_S (Official Cleaned — ICLR 2025)",
+  "qa_model": "gemini-3-flash-preview",
+  "judge_model": "gemini-3.8-flash",
+  "reasoning_mode": "HIGH_UNCAPPED (Sem Teto)",
+  "evaluated_questions": 500,
+  "overall_accuracy_pct": 90.6,
+  "task_averaged_accuracy_pct": 92.47,
+  "abstention_accuracy_pct": 83.33,
+  "abstention_count": 30,
+  "retrieval_recall_any_pct": 99.36,
+  "retrieval_recall_all_pct": 95.32,
+  "by_question_type": {
+    "knowledge-update": {
+      "correct": 74,
+      "total": 78,
+      "accuracy_pct": 94.87
+    },
+    "multi-session": {
+      "correct": 109,
+      "total": 133,
+      "accuracy_pct": 81.95
+    },
+    "single-session-assistant": {
+      "correct": 56,
+      "total": 56,
+      "accuracy_pct": 100.0
+    },
+    "single-session-preference": {
+      "correct": 27,
+      "total": 30,
+      "accuracy_pct": 90.0
+    },
+    "single-session-user": {
+      "correct": 70,
+      "total": 70,
+      "accuracy_pct": 100.0
+    },
+    "temporal-reasoning": {
+      "correct": 117,
+      "total": 133,
+      "accuracy_pct": 87.97
+    }
+  },
+  "total_prompt_tokens": 19069983,
+  "total_cached_tokens": 4675126,
+  "total_output_tokens": 100827,
+  "total_thoughts_tokens": 1215140,
+  "total_cost_usd": 11.5135,
+  "avg_cost_per_question_usd": 0.02303,
+  "budget_stopped": false
+}
